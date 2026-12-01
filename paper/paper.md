@@ -19,6 +19,11 @@ affiliations:
     - name: "Pontificia Universidad Javeriana"
       index: 1
 date: 26 March 2024
+reviewers:
+  - github: EwoutH
+    given-names: Ewout
+    surname: ter Hoeven
+    orcid: 0009-0002-0805-3425
 bibliography: paper.bib
 ---
 
